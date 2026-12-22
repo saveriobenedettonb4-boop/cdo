@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 76.9 76.9">
+  <defs>
+    <style>.cls-1{fill:none;stroke:#065699;stroke-width:2px;}.cls-2{fill:#065699;}</style>
+  </defs>
+  <g id="Livello_2" data-name="Livello 2">
+    <g id="Livello_1-2" data-name="Livello 1">
+      <g id="Raggruppa_5214" data-name="Raggruppa 5214">
+        <g id="Raggruppa_1638" data-name="Raggruppa 1638">
+          <path id="Tracciato_477" data-name="Tracciato 477" class="cls-1" d="M38.45,75.9A37.45,37.45,0,1,0,1,38.45H1A37.45,37.45,0,0,0,38.45,75.9Z"></path>
+        </g>
+        <g id="Raggruppa_5213" data-name="Raggruppa 5213">
+          <g id="Raggruppa_5212" data-name="Raggruppa 5212">
+            <path id="Tracciato_3015" data-name="Tracciato 3015" class="cls-2" d="M34.86,28.45h2.9v2.9a1,1,0,0,0,1,1,1,1,0,0,0,1-1v-2.9h2.9a1,1,0,0,0,0-1.94H39.7v-2.9a1,1,0,0,0-1-1,1,1,0,0,0-1,1v2.9h-2.9a1,1,0,0,0,0,1.94Z"></path>
+            <path id="Tracciato_3016" data-name="Tracciato 3016" class="cls-2" d="M51.32,26.51h-2.9V19.74a1,1,0,0,0-1-1H30a1,1,0,0,0-1,1h0v6.77h-2.9a4.84,4.84,0,0,0-4.84,4.84V56.52a1,1,0,0,0,1,1H55.19a1,1,0,0,0,1-1V31.35A4.86,4.86,0,0,0,51.32,26.51ZM31,20.7H46.48V34.26H31ZM44.54,55.56H32.92V45.88H44.54Zm9.68,0H46.48V44.91a1,1,0,0,0-1-1H32a1,1,0,0,0-1,1h0V55.56H23.24V31.36a2.91,2.91,0,0,1,2.9-2.9H29v6.77a1,1,0,0,0,1,1H47.45a1,1,0,0,0,1-1h0V28.45h2.9a2.9,2.9,0,0,1,2.9,2.9Z"></path>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

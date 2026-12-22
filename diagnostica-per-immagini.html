@@ -55,7 +55,7 @@
       <div><dt>Domenica</dt><dd>chiuso</dd></div>
     </dl>
     <h3>Convenzioni</h3>
-    <p>Siamo convenzionati con i principali fondi integrativi e assicurazioni. <a href="#" data-stub>Convenzioni e accordi</a></p>
+    <p>Siamo convenzionati con i principali fondi integrativi e assicurazioni. <a href="convenzioni-e-accordi.html">Convenzioni e accordi</a></p>
   </aside>
 
   <div class="corpo testi">
@@ -99,14 +99,30 @@
     </ul>
 
     <h2 class="sezione">Promozioni attive</h2>
-    <div class="promo">
-      <a href="https://radiologia.cdostiense.it/promo-ecografia-prostatica-per-prevenzione-maschile/" target="_blank" rel="noopener"><small>Quei piccoli fastidi urinari meritano attenzione.</small><b>Ecografia prostatica a 60€* fino al 31 gennaio</b><span>Scopri di più</span></a>
-      <a href="https://radiologia.cdostiense.it/promo-tac-al-torace-ad-alta-risoluzione-hrct/" target="_blank" rel="noopener"><small>Respiri smog o fumo ogni giorno?</small><b>TAC al torace ad alta risoluzione a 150€* fino al 31 gennaio</b><span>Scopri di più</span></a>
+    <div class="promo carosello" id="promo" aria-label="Promozioni attive">
+      <a href="https://radiologia.cdostiense.it/promo-ecografia-prostatica-per-prevenzione-maschile/" target="_blank" rel="noopener">
+        <img src="https://cdostiense.it/wp-content/uploads/2026/11/Centro-Diagnostico-Ostiense-promo-ecografia-prostatica-pacchetti.webp" alt="" loading="lazy" style="object-position:78% 40%">
+        <div><small>Quei piccoli fastidi urinari meritano attenzione.</small><b>Ecografia prostatica</b><p class="prezzo"><strong>60€*</strong> fino al 31 gennaio</p><span class="btn">Scopri la promozione <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+      </a>
+      <a href="https://radiologia.cdostiense.it/promo-tac-al-torace-ad-alta-risoluzione-hrct/" target="_blank" rel="noopener">
+        <img src="https://cdostiense.it/wp-content/uploads/2026/11/Centro-Diagnostico-Ostiense-promo-tac-al-torace-pacchetti.webp" alt="" loading="lazy" style="object-position:68% 40%">
+        <div><small>Respiri smog o fumo ogni giorno?</small><b>TAC al torace ad alta risoluzione</b><p class="prezzo"><strong>150€*</strong> fino al 31 gennaio</p><span class="btn">Scopri la promozione <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+      </a>
+    </div>
+    <div class="comandi">
+      <div class="avanzamento" aria-hidden="true"><i></i></div>
+      <button type="button" data-verso="-1" aria-label="Pacchetti precedenti"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M15 9H3M8 4 3 9l5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button type="button" data-verso="1" aria-label="Pacchetti successivi"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
     </div>
     <p class="nota-promo">*Prezzo valido in regime privato. Se hai un’assicurazione contattaci per conoscere la tariffa a te dedicata.</p>
 
     <h2 class="sezione">Staff medico</h2>
-    <ul class="griglia medici-visita" id="staff"></ul>
+    <ul class="carosello" id="staff" aria-label="Staff medico"></ul>
+    <div class="comandi">
+      <div class="avanzamento" aria-hidden="true"><i></i></div>
+      <button type="button" data-verso="-1" aria-label="Medici precedenti"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M15 9H3M8 4 3 9l5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button type="button" data-verso="1" aria-label="Medici successivi"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
     <p class="tutti-medici"><a href="medici.html">Tutti gli altri specialisti del centro</a></p>
 
     <section class="richiesta" id="richiesta" aria-labelledby="rich-t">

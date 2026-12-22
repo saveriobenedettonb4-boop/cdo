@@ -7,3 +7,4 @@ $('#staff').innerHTML = STAFF.map(([c, n]) => MEDICI.find(m => m.cognome === c &
   return '<li>' + (m.profilo ? `<a class="scheda" href="${m.profilo}" target="_blank" rel="noopener">${dentro}${frecciaStaff}</a>` : `<div class="scheda">${dentro}</div>`) + '</li>';
 }).join('');
 $('#staff').addEventListener('error', e => { if (e.target.src !== SAGOMA) e.target.src = SAGOMA; }, true);
+

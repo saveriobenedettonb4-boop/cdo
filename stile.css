@@ -72,14 +72,40 @@ h1{font-size:clamp(38px,4.6vw,60px);line-height:1.06}
 .mega a:hover{background:none;color:var(--accento-scuro);text-decoration:underline}
 .mega .vedi{display:inline-block;margin-top:6px;padding:0;color:var(--accento-scuro);font-size:15px;font-weight:600;text-decoration:underline;text-underline-offset:3px}
 .mega-lato{align-self:start;display:grid;gap:12px}
-.tendina.mega .servizio{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px 16px;padding:10px 20px 18px 10px;border:1.5px solid transparent;border-radius:var(--r);background:var(--card)}
-.tendina.mega .servizio:hover{border-color:var(--accento);background:var(--card);text-decoration:none}
+.tendina .servizio{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;align-content:start;gap:12px 16px;padding:10px 20px 18px 10px;border:1.5px solid transparent;border-radius:var(--r);background:var(--card)}
+.tendina .servizio:hover{border-color:var(--accento);background:var(--card);text-decoration:none}
 .servizio img{grid-column:1/-1;width:100%;height:110px;border-radius:16px;object-fit:cover}
 .servizio span{padding-left:10px}
 @media (max-width:1275px){.servizio span{padding-left:0}}
 .servizio b{display:block;margin-bottom:4px;font-size:17px;font-weight:600}
 .servizio small{display:block;font-size:15px;line-height:1.4}
 .servizio .freccia{width:18px;height:18px;color:var(--accento)}
+/* tendine delle altre voci: elenco con icone o righe a sinistra, card o box informativo a destra */
+/* stesso distacco dalla testata del mega menu; il ponte invisibile tiene aperta la tendina passando col mouse */
+.tendina.ricca{top:calc(100% + 8px);gap:16px;padding:16px;box-shadow:0 24px 56px rgb(6 86 153/.18)}
+.ricca::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:10px}
+.voce[aria-expanded=true]+.ricca{display:grid}
+.ricca[data-voce="Aree mediche"]{width:460px}
+.ricca[data-voce="Prenotare e convenzioni"],.ricca[data-voce="Il centro"]{grid-template-columns:240px 280px}
+.ricca[data-voce="Promo"]{grid-template-columns:repeat(2,280px)}
+.vocimenu{display:grid;align-content:start;gap:2px;margin:0;padding:0;list-style:none}
+.tendina .vocimenu a{display:flex;align-items:center;gap:14px;padding:12px;border-radius:16px;font-weight:600}
+.tendina .vocimenu a:hover{background:var(--card)}
+.vocimenu img{flex:none;width:40px;height:40px}
+.righe a{justify-content:space-between}
+.righe .freccia{flex:none;width:16px;height:16px;color:var(--accento)}
+.tendina .info p a{white-space:nowrap}
+.vocimenu b{display:block;font-weight:600}
+.vocimenu small{display:block;margin-top:2px;color:var(--testo);font-size:15px;font-weight:400;line-height:1.35}
+.piede{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:8px;padding:14px 4px 0 0;border-top:1px solid var(--linea)}
+.tendina .btn.pieno{display:flex;padding:0 18px;border-radius:var(--r-ctrl);color:#fff;font-weight:600;text-decoration:none}
+.tendina .btn.pieno:hover{background:var(--accento-scuro)}
+.info{display:grid;align-content:start;gap:10px;padding:20px;border-radius:var(--r);background:var(--card)}
+.info b{color:var(--blu);font-size:17px}
+.info p{font-size:16px}
+.tendina .info p a{display:inline;padding:0;color:var(--accento-scuro);font-weight:600;text-decoration:underline}
+.info .orari{font-size:15px}
+.info .btn{margin-top:6px}
 .tendina.mega .mega-lato .btn{display:flex;margin-top:6px;padding:0 16px;border-radius:var(--r-ctrl);color:#fff;font-weight:600;text-decoration:none;white-space:normal;text-align:center}
 
 /* hero in due versioni: .scena (vetro, quando manca la foto: testo centrato in altezza) e .scena.con-foto (testo in basso; --foto, --y taglio, --x taglio su telefono) */
@@ -172,7 +198,7 @@ a.scheda:hover{border-color:var(--accento)}
 .pagine button[aria-current]{background:var(--accento);color:#fff}
 .pagine button:disabled{opacity:.35}
 .pagine span{min-width:24px;text-align:center}
-.visite .area{min-height:68px;padding:12px 24px}
+.visite .area{min-height:68px;padding:12px 24px;font-size:1.25rem}
 
 /* scheda del singolo medico: testo a sinistra, prenotazioni fisse a destra */
 .profilo{padding-top:24px;display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:32px 64px;padding-bottom:88px}
@@ -202,9 +228,8 @@ details>dl{grid-template-columns:190px 1fr;gap:16px 24px}
 dt{font-weight:600}
 dd{margin:0}
 .prestazioni{display:grid;gap:12px;margin:20px 0 0;padding:0;list-style:none}
-.prestazioni li{position:relative;display:flex;align-items:center;gap:20px;min-height:76px;padding:12px 24px;border:1.5px solid transparent;border-radius:var(--r);background:var(--card)}
-.prestazioni li:hover{border-color:var(--accento)}
-.prestazioni li>a:first-child{flex:1;color:var(--blu);font-size:18px;text-decoration:none}
+.prestazioni li{position:relative;display:flex;align-items:center;gap:20px;min-height:76px;padding:12px 24px;border-radius:var(--r);}
+.prestazioni li>a:first-child{flex:1;color:var(--blu);font-size:1.25rem;font-weight:600;text-decoration:none}
 .prestazioni li>a:first-child::after{content:"";position:absolute;inset:0;border-radius:inherit}
 .prestazioni .btn{position:relative}
 .prestazioni svg{flex:none;width:16px;height:16px;color:var(--accento)}
@@ -236,13 +261,60 @@ dd{margin:0}
 .orari{display:grid;gap:4px;margin:0;font-size:16px}
 .orari div{display:flex;justify-content:space-between;gap:12px}
 .orari dt{font-weight:600}
-.promo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:20px}
-.promo a{display:flex;flex-direction:column;gap:8px;padding:24px;border-radius:var(--r);background:var(--blu);color:#fff;text-decoration:none}
-.promo small{font-size:15px}
-.promo b{font-size:21px;font-weight:600;line-height:1.25}
-.promo span{margin-top:auto;padding-top:8px;font-weight:600;text-decoration:underline;text-underline-offset:3px}
-.promo a:hover{background:#04477F}
+/* convenzioni e accordi */
+.riquadri{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}
+.riquadro{padding:28px;border-radius:var(--r);background:var(--card)}
+.riquadro h3{margin-bottom:10px;font-size:20px}
+.riquadro p{font-size:17px}
+.accordo{margin-top:64px;padding:36px}
+.accordo h2{margin-bottom:16px;font-size:28px}
+.accordo p+p{margin-top:12px}
+.accordo a,.cerca-logo~p a{color:var(--accento-scuro);font-weight:600}
+.cerca-logo{display:grid;gap:8px;max-width:420px;margin:24px 0 16px;font-weight:600}
+.cerca-logo>span{display:flex;align-items:center;gap:10px}
+.cerca-logo input{height:var(--h);padding:0 16px;border:1px solid #C9DAEA;border-radius:var(--r-ctrl);background:#fff;font-weight:400}
+.loghi{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:0;padding:0;list-style:none}
+.loghi li{display:grid;place-items:center;aspect-ratio:5/3;padding:8px;border:1px solid var(--linea);border-radius:16px;background:#fff}
+.loghi img{width:100%;height:100%;object-fit:contain}
+.vuoto-loghi{margin-top:12px}
+.modi li{gap:24px}
+.modi li>div{flex:1;display:grid;gap:2px;min-width:0}
+.modi b{color:var(--blu);font-size:1.25rem;font-weight:600}
+.modi span{font-size:16px}
+.modi .btn{flex:none}
+.modi .icona{flex:none;width:52px;height:52px}
+.nowrap{white-space:nowrap}
+.promo .desc{margin:6px 0 18px;font-size:17px}
+/* promozioni: una per riga, testo su blu pieno a sinistra, foto a destra come blocco a sé (niente foto sotto il testo) */
+.promo{display:grid;gap:16px;margin-top:20px}
+.promo a{display:flex;flex-direction:row-reverse;overflow:hidden;border-radius:var(--r);background:var(--blu);color:#fff;text-decoration:none}
+.promo img{width:46%;min-height:280px;object-fit:cover;background:var(--tinta)}
+.promo a>div{flex:1;display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:32px}
+.promo small{font-size:16px}
+.promo b{font-size:22px;font-weight:600;line-height:1.2;letter-spacing:-.01em}
+.prezzo{display:flex;align-items:baseline;gap:10px;margin:6px 0 18px;font-size:16px}
+.prezzo strong{font-size:44px;font-weight:600;line-height:1;letter-spacing:-.03em}
+.promo .btn{margin-top:auto;gap:10px;border-color:#fff;background:#fff;color:var(--blu)}
+.promo .btn svg{width:18px;height:18px}
+.promo a:hover .btn{background:var(--tinta);border-color:var(--tinta)}
+@media (max-width:640px){.promo a{flex-direction:column}.promo img{width:100%;min-height:0;height:190px}.promo a>div{padding:24px}}
 .nota-promo{margin-top:12px;font-size:15px}
+/* carosello dello staff: scorre col dito o con le frecce, si ferma su ogni card; la card dopo si vede a metà */
+.carosello{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 32px)/2.6);gap:16px;margin:20px 0 0;padding:0;list-style:none;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;overscroll-behavior-x:contain;scrollbar-width:none}
+.carosello::-webkit-scrollbar{display:none}
+.carosello>*{scroll-snap-align:start}
+.promo.carosello{grid-auto-columns:88%;gap:16px}
+.carosello .scheda{position:relative;flex-direction:column;align-items:flex-start;gap:14px;min-height:0}
+.carosello .scheda div{padding-right:28px}
+.carosello .foto{width:64px;height:64px}
+.carosello .scheda>svg.freccia{position:absolute;right:20px;bottom:22px}
+.comandi{display:flex;align-items:center;gap:8px;margin-top:20px}
+.avanzamento{flex:1;height:3px;margin-right:16px;border-radius:3px;background:var(--linea);overflow:hidden}
+.avanzamento i{display:block;height:100%;border-radius:inherit;background:var(--accento);transition:translate .2s}
+.comandi button{display:grid;place-items:center;width:44px;height:44px;padding:0;border:1px solid #C9DAEA;border-radius:50%;background:#fff;color:var(--blu)}
+.comandi button:hover:not(:disabled){border-color:var(--accento)}
+.comandi button:disabled{opacity:.35}
+.comandi svg{width:18px;height:18px}
 .tutti-medici{margin-top:20px}
 .tutti-medici a{color:var(--accento-scuro);font-weight:600}
 
@@ -288,9 +360,16 @@ footer a{color:#fff}
   .mega h3{margin:0;font-size:inherit;letter-spacing:0}
   .mega h3 a{padding:10px 12px;font-weight:500}
   .mega-lato{gap:0}
-  .tendina.mega .servizio{display:block;padding:10px 12px;border:0;background:none}
+  .tendina .servizio{display:block;padding:10px 12px;border:0;background:none}
   .servizio b{margin:0;font-size:17px;font-weight:500}
   .tendina.mega .mega-lato .btn{margin-top:8px}
+  /* tendine semplici su telefono e tablet: solo le voci, senza foto, descrizioni e box */
+  .tendina.ricca{width:auto;padding:0 0 10px;box-shadow:none}
+  .voce[aria-expanded=true]+.ricca{display:grid;grid-template-columns:minmax(0,1fr)!important;gap:0}
+  .ricca :is(.righe .freccia,.vocimenu img,.vocimenu small,.servizio img,.servizio small,.servizio .freccia,.info){display:none}
+  .tendina .vocimenu a{padding:10px 12px;font-weight:500}
+  .tendina.ricca .servizio{display:block;padding:10px 12px;border:0;background:none}
+  .piede{margin:0;padding:8px 0 0;border:0;flex-direction:column;align-items:stretch}
   .griglia{grid-template-columns:repeat(2,minmax(0,1fr))}
   .aree{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
@@ -360,7 +439,14 @@ footer a{color:#fff}
   .griglia{grid-template-columns:1fr;gap:12px}
   .richiesta{padding:20px}
   .modulo{grid-template-columns:minmax(0,1fr)}
-  .promo,.medici-visita{grid-template-columns:minmax(0,1fr)}
+  .medici-visita,.riquadri{grid-template-columns:minmax(0,1fr)}
+  .loghi{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .modi li{flex-wrap:wrap;gap:12px 16px}
+  .modi li>div{flex:1 1 0}
+  .modi .btn{flex:1 1 100%}
+  .modi .icona{align-self:flex-start;width:44px;height:44px}
+  .accordo{padding:24px}
+  .carosello{grid-auto-columns:80%;margin-inline:-16px;padding-inline:16px;scroll-padding-inline:16px}
   .modulo .btn{justify-self:stretch}
   .visite{gap:8px}
   .visite .area{min-height:60px;padding:10px 16px}
@@ -370,3 +456,18 @@ footer a{color:#fff}
   .chiusura .btn{flex:1 1 220px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* vetro: solo sugli elementi che stanno sopra la pagina (testata, logo della hero, box Prenotazioni, striscia delle lettere); dietro il box una luce che lo segue */
+main:has(.prenota-box){background-image:radial-gradient(260px 260px at calc(50% + 560px) 22%,rgb(13 122 132/.30),transparent 70%),radial-gradient(280px 280px at calc(50% + 400px) 62%,rgb(6 86 153/.24),transparent 70%);background-attachment:fixed;background-repeat:no-repeat}
+.prenota-box{background:rgb(255 255 255/.55);border:1.5px solid #fff;-webkit-backdrop-filter:blur(28px) saturate(170%);backdrop-filter:blur(28px) saturate(170%);box-shadow:0 24px 60px rgb(6 86 153/.14),inset 0 1px 0 #fff}
+.prenota-box h3{border-top-color:rgb(6 86 153/.14)}
+.fascia{border:1px solid rgb(255 255 255/.8);background:rgb(255 255 255/.72);-webkit-backdrop-filter:blur(24px) saturate(160%);backdrop-filter:blur(24px) saturate(160%);box-shadow:inset 0 1px 0 #fff,0 8px 28px rgb(6 86 153/.12)}
+/* righe di visite ed esami: stessa famiglia del box, senza vetro */
+.prestazioni li,.visite .area{background:linear-gradient(180deg,#fff,#F6F9FC);border:1px solid #C9DAEA;box-shadow:0 10px 28px rgb(6 86 153/.08),inset 0 1px 0 #fff,inset 0 -1px 0 rgb(6 86 153/.05)}
+.prestazioni li:hover,.visite .area:hover{border-color:var(--accento)}
+@media (max-width:1180px){
+  /* il box non è più fisso: la luce sta in cima alla colonna, dietro il box */
+  main:has(.prenota-box){background-image:none}
+  .profilo{background:radial-gradient(220px 220px at 85% 40px,rgb(13 122 132/.30),transparent 70%) no-repeat,radial-gradient(240px 240px at 15% 300px,rgb(6 86 153/.24),transparent 70%) no-repeat}
+}
+
