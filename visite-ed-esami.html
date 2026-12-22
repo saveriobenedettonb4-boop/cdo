@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visite ed esami</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="stile.css">
+</head>
+<body data-sezione="Visite ed esami">
+
+<div class="azioni">
+  <div class="wrap">
+    <a href="#" data-stub>Referti online</a>
+    <a href="#" data-stub>Ti richiamiamo noi</a>
+    <a href="tel:+3906571071">CUP 06 571 071</a>
+  </div>
+</div>
+
+<header class="testata sospesa">
+  <div class="wrap">
+    <a class="logo" href="#" data-stub><img src="logo.svg" alt="Centro Diagnostico Ostiense, vai alla home" width="249" height="46"></a>
+    <button class="btn burger" id="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" aria-label="Principale"><ul id="voci"></ul></nav>
+    <a class="lente" href="#" data-stub aria-label="Cerca nel sito"><img src="icona-ricerca.svg" alt="" width="22" height="22"></a>
+    <a class="btn pieno prenota" href="#" data-stub>Prenota una visita</a>
+  </div>
+</header>
+
+<main>
+  <!-- hero: con foto usare class="scena con-foto" e --foto; senza foto togliere "con-foto" e resta la versione in vetro -->
+  <div class="scena"><div class="vetri" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="wrap">
+    <p class="briciole"><a href="#" data-stub>Home</a> / <span aria-current="page">Visite ed esami</span></p>
+    <div class="testo">
+      <h1>Visite ed esami</h1>
+      <p>Cerca e prenota una visita specialistica o un esame diagnostico.</p>
+      <div class="cta">
+        <a class="btn pieno" href="#" data-stub>Prenota una visita</a>
+      </div>
+    </div>
+  </div></div>
+
+  <div class="wrap">
+    <form class="cerca riga" id="cerca" role="search" aria-labelledby="cerca-t">
+      <h2 id="cerca-t">Trova una visita o un esame</h2>
+      <div class="barra">
+        <label class="pezzo"><b>Nome della visita o dell’esame</b><input id="q" type="search" placeholder="Es. Ecografia" autocomplete="off"></label>
+        <button class="btn pieno" id="mostra">Mostra i risultati</button>
+      </div>
+    </form>
+  </div>
+
+  <div class="indice"><div class="wrap"><div class="fascia">
+    <h2 id="indice-t">Filtra per lettera</h2>
+    <div id="indice" role="group" aria-labelledby="indice-t"></div>
+  </div></div></div>
+
+  <div class="wrap" id="risultati">
+    <div class="esito"><h2 id="esito" aria-live="polite"></h2><button class="link" type="button" id="azzera" hidden>Mostra tutto</button></div>
+    <div id="elenco"></div>
+  </div>
+
+  <section class="chiusura">
+    <div class="wrap">
+      <div><h2>Non trovi la visita o l’esame?</h2><p>Chiama il CUP allo <a href="tel:+3906571071">06 571 071</a> o lasciaci il tuo numero.</p></div>
+      <div class="cta">
+        <a class="btn pieno" href="#" data-stub>Prenota una visita</a>
+        <a class="btn" href="#" data-stub>Ti richiamiamo noi</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav aria-label="Piè di pagina"><a href="#" data-stub>Chi siamo</a><a href="#" data-stub>Contatti</a><a href="#" data-stub>Privacy policy</a><a href="#" data-stub>Cookie policy</a></nav>
+    <span>Prototipo di lavoro, non è il sito pubblicato.</span>
+  </div>
+</footer>
+
+<div class="avviso" id="avviso" role="status"></div>
+<script src="menu.js"></script>
+<script src="visite.js"></script>
+<script src="visite-ed-esami.js"></script>
+</body>
+</html>

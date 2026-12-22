@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" id="Livello_2" data-name="Livello 2" viewBox="0 0 412.66 365.06">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke: #065699;
+      }
+
+      .cls-1, .cls-2 {
+        fill: none;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 16px;
+      }
+
+      .cls-2 {
+        stroke: #e73431;
+      }
+    </style>
+  </defs>
+  <g id="Livello_1-2" data-name="Livello 1">
+    <rect class="cls-1" x="8" y="8" width="396.66" height="349.06" rx="15.87" ry="15.87"></rect>
+    <g>
+      <path class="cls-2" d="M71.47,63.53c0,7.93,14.06,47.6,79.33,47.6"></path>
+      <path class="cls-2" d="M341.19,63.53c0,7.93-14.06,47.6-79.33,47.6"></path>
+      <ellipse class="cls-2" cx="206.33" cy="117.08" rx="15.87" ry="5.95"></ellipse>
+      <path class="cls-2" d="M77.53,150.8c9,14.1,29.75,31.73,73.27,31.73"></path>
+      <ellipse class="cls-2" cx="206.33" cy="176.58" rx="15.87" ry="5.95"></ellipse>
+      <path class="cls-2" d="M87.33,233.72c11.76,10.66,31.45,20.2,63.47,20.2"></path>
+      <path class="cls-2" d="M335.13,150.8c-9,14.1-29.75,31.73-73.27,31.73"></path>
+      <path class="cls-2" d="M325.33,233.72c-11.76,10.66-31.45,20.2-63.47,20.2"></path>
+      <ellipse class="cls-2" cx="206.33" cy="236.08" rx="15.87" ry="5.95"></ellipse>
+      <ellipse class="cls-2" cx="206.33" cy="295.58" rx="15.87" ry="5.95"></ellipse>
+    </g>
+  </g>
+</svg>

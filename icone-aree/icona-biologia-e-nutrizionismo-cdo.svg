@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 414.1 414.1">
+  <defs>
+    <style>.cls-1,.cls-2{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:16px;}.cls-1{stroke:#065699;}.cls-2{stroke:#e73431;}</style>
+  </defs>
+  <g id="Livello_2" data-name="Livello 2">
+    <g id="Livello_1-2" data-name="Livello 1">
+      <polyline class="cls-1" points="290.52 187.79 290.52 40.1 245.58 40.1"></polyline>
+      <polyline class="cls-1" points="52.95 40.1 8 40.1 8 406.1 219.89 406.1"></polyline>
+      <path class="cls-2" d="M219.89,65.79V46.53a12.84,12.84,0,0,0-12.84-12.85V8H91.47V33.68A12.84,12.84,0,0,0,78.63,46.53V65.79Z"></path>
+      <polyline class="cls-2" points="130 33.68 130 40.1 168.53 40.1 168.53 33.68"></polyline>
+      <line class="cls-1" x1="59.37" y1="136.42" x2="239.16" y2="136.42"></line>
+      <line class="cls-1" x1="59.37" y1="162.1" x2="207.05" y2="162.1"></line>
+      <line class="cls-1" x1="59.37" y1="213.47" x2="239.16" y2="213.47"></line>
+      <line class="cls-1" x1="59.37" y1="239.16" x2="181.37" y2="239.16"></line>
+      <line class="cls-1" x1="59.37" y1="290.52" x2="181.37" y2="290.52"></line>
+      <line class="cls-1" x1="59.37" y1="316.21" x2="149.26" y2="316.21"></line>
+      <path class="cls-1" d="M290.52,213.47s19.14,5.61,19.27,38.53"></path>
+      <path class="cls-1" d="M380.43,181.21c-15.18,3.57-20.26,24.68-31.48,30s-24.84,1-30.45-9.64a22.32,22.32,0,0,1-1.17-2.63c-3.55-9.9,1.6-20.34,11.3-26.21C350.12,159.69,380.43,181.21,380.43,181.21Z"></path>
+      <path class="cls-1" d="M309.79,252c-3.4-13.16,3.86-45,29.54-57.79"></path>
+      <path class="cls-2" d="M339.35,406.1c29.34,0,66.75-45.77,66.75-107.92,0-45.61-41.87-78.78-96.19-45.61-54.56-33.17-96.44,0-96.44,45.61,0,62.15,37.66,107.92,67,107.92Z"></path>
+    </g>
+  </g>
+</svg>

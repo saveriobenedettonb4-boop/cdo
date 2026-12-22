@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 506 271.65">
+  <defs>
+    <style>.cls-1,.cls-2{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:16px;}.cls-1{stroke:#065699;}.cls-2{stroke:#e73431;}</style>
+  </defs>
+  <g id="Livello_2" data-name="Livello 2">
+    <g id="Livello_1-2" data-name="Livello 1">
+      <path class="cls-1" d="M231.69,87a53.3,53.3,0,1,1-21.3,16.87"></path>
+      <path class="cls-1" d="M253,8C389.16,8,498,135.83,498,135.83S389.16,263.65,253,263.65,8,135.83,8,135.83,116.84,8,253,8Z"></path>
+      <path class="cls-2" d="M253,8A127.83,127.83,0,1,1,125.17,135.82,127.82,127.82,0,0,1,253,8Z"></path>
+    </g>
+  </g>
+</svg>

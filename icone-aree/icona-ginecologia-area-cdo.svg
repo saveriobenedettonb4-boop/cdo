@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 287.88 466.43">
+  <defs>
+    <style>.cls-1,.cls-2{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:16px;}.cls-1{stroke:#e73431;}.cls-2{stroke:#065699;}</style>
+  </defs>
+  <g id="Livello_2" data-name="Livello 2">
+    <g id="Livello_1-2" data-name="Livello 1">
+      <path class="cls-1" d="M161.42,194.13c13.65-2.58,27.31-8.1,41-16.72a6.11,6.11,0,0,0-.07-10.31,18.64,18.64,0,0,1-8.23-15.48V126.14c0-27.18-21.72-47.77-50.14-47.77S93.8,99,93.8,126.14v25.48a18.66,18.66,0,0,1-8.23,15.48,6.12,6.12,0,0,0-.08,10.31c13.66,8.62,27.31,14.14,41,16.72C122,222.86,73,203.49,73,243.85V260a136.06,136.06,0,0,0,141.92,0V243.85C214.9,203.49,165.9,222.86,161.42,194.13Z"></path>
+      <circle class="cls-2" cx="143.94" cy="143.94" r="135.94" transform="translate(-1.43 286.43) rotate(-89.43)"></circle>
+      <line class="cls-2" x1="143.94" y1="279.88" x2="143.94" y2="458.43"></line>
+      <line class="cls-2" x1="233.21" y1="369.15" x2="54.66" y2="369.15"></line>
+    </g>
+  </g>
+</svg>
