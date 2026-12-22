@@ -7,7 +7,7 @@ const freccia = '<svg class="freccia" viewBox="0 0 18 18" aria-hidden="true"><pa
 function mostra() {
   const q = piatto($('#q').value.trim());
   const lista = AREE.filter(([n]) => (!lettera || n[0] === lettera) && piatto(n).includes(q));
-  $('#aree').innerHTML = lista.map(([n, u, i]) => `<li><a class="area" href="https://cdostiense.it/aree-mediche/${u}/" target="_blank" rel="noopener"><img src="icone-aree/${i}" alt=""><span>${n}</span>${freccia}</a></li>`).join('');
+  $('#aree').innerHTML = lista.map(([n, u, i]) => `<li><a class="area" href="${u === 'diagnostica-per-immagini-a-roma' ? 'diagnostica-per-immagini.html' : `https://cdostiense.it/aree-mediche/${u}/`}"${u === 'diagnostica-per-immagini-a-roma' ? '' : ' target="_blank" rel="noopener"'}><img src="icone-aree/${i}" alt=""><span>${n}</span>${freccia}</a></li>`).join('');
   const filtrato = q || lettera;
   $('#esito').textContent = !filtrato || !lista.length ? '' : lista.length + (lista.length === 1 ? ' area medica' : ' aree mediche');
   $('#azzera').hidden = !filtrato;

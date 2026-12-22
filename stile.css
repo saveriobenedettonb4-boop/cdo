@@ -1,6 +1,6 @@
 /* Stile comune: medici.html, dott-rocco-adduci.html, aree-mediche.html, visite-ed-esami.html */
 :root{
-  --blu:#065699; --accento:#0D7A84; --accento-scuro:#095D65;
+  --blu:#065699; --testo:#212529; --accento:#0D7A84; --accento-scuro:#199CA5;
   --linea:#E3E8ED; --fondo:#FFFFFF; --superficie:#F7F8F9; --card:#EFF4F6; --tinta:#E6F0F8; --spento:#EEF2F6;
   --r:24px; --r-ctrl:12px; --h:48px;
   --font:'Archivo','Helvetica Neue',Arial,sans-serif;
@@ -8,7 +8,7 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;font:400 17px/1.5 var(--font);color:var(--blu);background:var(--fondo)}
+body{margin:0;font:400 17px/1.5 var(--font);color:var(--testo);background:var(--fondo)}
 h1,h2,h3{margin:0;color:var(--blu);font-weight:600;letter-spacing:-.02em;text-wrap:balance}
 p{margin:0}
 button,input,select{font:inherit;color:inherit}
@@ -151,20 +151,27 @@ a.scheda:hover{border-color:var(--accento)}
 .foto{flex:none;width:80px;height:80px;border-radius:50%;background:var(--tinta);object-fit:cover}
 .scheda div{flex:1;min-width:0}
 .scheda strong{display:block;font-size:18px;font-weight:600;line-height:1.25;color:var(--blu);overflow-wrap:anywhere}
-.scheda p{margin-top:3px;font-size:16px;line-height:1.35;color:var(--blu)}
+.scheda p{margin-top:3px;font-size:16px;line-height:1.35;color:var(--testo)}
 .scheda>svg.freccia,.area>svg.freccia{flex:none;width:18px;height:18px;color:var(--accento)}
 .vuoto{padding:40px 0 60px;border-top:1px solid var(--linea);font-size:19px}
 
 /* archivio delle aree mediche */
 .aree{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:0;padding:32px 0 0;list-style:none}
 .esito:not(:has(h2:empty))+.aree{padding-top:0}
-.area{display:flex;align-items:center;gap:14px;height:100%;min-height:104px;padding:16px 18px;border:1.5px solid transparent;border-radius:var(--r);background:var(--card);font-size:17px;font-weight:600;line-height:1.25;text-decoration:none;color:inherit}
+.area{display:flex;align-items:center;gap:14px;height:100%;min-height:104px;padding:16px 18px;border:1.5px solid transparent;border-radius:var(--r);background:var(--card);font-size:17px;font-weight:600;line-height:1.25;text-decoration:none;color:var(--blu)}
 .area:hover{border-color:var(--accento)}
 .area span{flex:1;hyphens:auto;min-width:0;overflow-wrap:anywhere}
 .area img{flex:none;width:56px;height:56px;object-fit:contain}
 
 /* archivio di visite ed esami */
-.visite{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 16px}
+.visite{grid-template-columns:minmax(0,1fr);gap:12px}
+.pagine{display:flex;justify-content:center;align-items:center;gap:6px;padding:32px 0 72px}
+.pagine:empty{padding:0 0 72px}
+.pagine button{min-width:44px;height:44px;padding:0 12px;border:0;border-radius:var(--r-ctrl);background:none;color:var(--blu);font-weight:600}
+.pagine button:hover:not(:disabled){background:var(--card)}
+.pagine button[aria-current]{background:var(--accento);color:#fff}
+.pagine button:disabled{opacity:.35}
+.pagine span{min-width:24px;text-align:center}
 .visite .area{min-height:68px;padding:12px 24px}
 
 /* scheda del singolo medico: testo a sinistra, prenotazioni fisse a destra */
@@ -197,7 +204,7 @@ dd{margin:0}
 .prestazioni{display:grid;gap:12px;margin:20px 0 0;padding:0;list-style:none}
 .prestazioni li{position:relative;display:flex;align-items:center;gap:20px;min-height:76px;padding:12px 24px;border:1.5px solid transparent;border-radius:var(--r);background:var(--card)}
 .prestazioni li:hover{border-color:var(--accento)}
-.prestazioni li>a:first-child{flex:1;color:inherit;font-size:18px;text-decoration:none}
+.prestazioni li>a:first-child{flex:1;color:var(--blu);font-size:18px;text-decoration:none}
 .prestazioni li>a:first-child::after{content:"";position:absolute;inset:0;border-radius:inherit}
 .prestazioni .btn{position:relative}
 .prestazioni svg{flex:none;width:16px;height:16px;color:var(--accento)}
@@ -221,6 +228,23 @@ dd{margin:0}
 .modulo .spunta a{color:var(--accento-scuro);font-weight:600}
 .modulo .nota{font-size:15px}
 .modulo .btn{justify-self:start}
+
+/* pagina di un'area medica: stessa impaginazione del singolo medico */
+.elenco{display:grid;gap:6px;max-width:42em;margin:12px 0;padding-left:22px;font-size:18px}
+.elenco li::marker{color:var(--accento)}
+.testi>p+p{margin-top:12px}
+.orari{display:grid;gap:4px;margin:0;font-size:16px}
+.orari div{display:flex;justify-content:space-between;gap:12px}
+.orari dt{font-weight:600}
+.promo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:20px}
+.promo a{display:flex;flex-direction:column;gap:8px;padding:24px;border-radius:var(--r);background:var(--blu);color:#fff;text-decoration:none}
+.promo small{font-size:15px}
+.promo b{font-size:21px;font-weight:600;line-height:1.25}
+.promo span{margin-top:auto;padding-top:8px;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.promo a:hover{background:#04477F}
+.nota-promo{margin-top:12px;font-size:15px}
+.tutti-medici{margin-top:20px}
+.tutti-medici a{color:var(--accento-scuro);font-weight:600}
 
 /* chiusura e footer */
 .chiusura{padding:0 24px 72px}
@@ -336,6 +360,7 @@ footer a{color:#fff}
   .griglia{grid-template-columns:1fr;gap:12px}
   .richiesta{padding:20px}
   .modulo{grid-template-columns:minmax(0,1fr)}
+  .promo,.medici-visita{grid-template-columns:minmax(0,1fr)}
   .modulo .btn{justify-self:stretch}
   .visite{gap:8px}
   .visite .area{min-height:60px;padding:10px 16px}
