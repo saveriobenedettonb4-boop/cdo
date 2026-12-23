@@ -9,7 +9,7 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font:400 17px/1.5 var(--font);color:var(--testo);background:var(--fondo)}
-h1,h2,h3{margin:0;color:var(--blu);font-weight:600;letter-spacing:-.02em;text-wrap:balance}
+h1,h2,h3{margin:0;color:var(--blu);font-weight:400;letter-spacing:-.02em;text-wrap:balance}
 p{margin:0}
 button,input,select{font:inherit;color:inherit}
 button{cursor:pointer}
@@ -18,6 +18,7 @@ button{cursor:pointer}
 .wrap{max-width:1320px;margin:0 auto;padding:0 24px}
 
 .btn{display:inline-flex;align-items:center;justify-content:center;height:var(--h);padding:0 22px;border:1.5px solid var(--accento);border-radius:var(--r-ctrl);background:#fff;color:var(--accento-scuro);font-weight:600;text-decoration:none;white-space:nowrap}
+.prenota{gap:10px}
 .btn:hover{background:var(--tinta)}
 .btn.pieno{background:var(--accento);color:#fff}
 .btn.pieno:hover{background:var(--accento-scuro);border-color:var(--accento-scuro)}
@@ -65,14 +66,14 @@ h1{font-size:clamp(38px,4.6vw,60px);line-height:1.06}
 .voce[aria-expanded=true]+.mega{display:grid}
 .mega-gruppi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 40px}
 .mega h3{margin-bottom:8px;font-size:17px;letter-spacing:-.01em}
-.mega h3 a{padding:0;font-weight:600}
+.mega h3 a{padding:0;font-weight:400}
 .mega ul,.mega ol{margin:0;padding:0;list-style:none}
 .mega li a{padding:5px 0;font-size:15px;font-weight:400;line-height:1.35}
-.tendina.mega a{border-radius:0}
+.tendina.mega a:not(.servizio){border-radius:0}
 .mega a:hover{background:none;color:var(--accento-scuro);text-decoration:underline}
 .mega .vedi{display:inline-block;margin-top:6px;padding:0;color:var(--accento-scuro);font-size:15px;font-weight:600;text-decoration:underline;text-underline-offset:3px}
 .mega-lato{align-self:start;display:grid;gap:12px}
-.tendina .servizio{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;align-content:start;gap:12px 16px;padding:10px 20px 18px 10px;border:1.5px solid transparent;border-radius:var(--r);background:var(--card)}
+.tendina .servizio{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;align-content:start;gap:12px 16px;padding:10px 20px 18px 10px;border:1px solid #C9DAEA;border-radius:var(--r);background:var(--card)}
 .tendina .servizio:hover{border-color:var(--accento);background:var(--card);text-decoration:none}
 .servizio img{grid-column:1/-1;width:100%;height:110px;border-radius:16px;object-fit:cover}
 .servizio span{padding-left:10px}
@@ -471,3 +472,145 @@ main:has(.prenota-box){background-image:radial-gradient(260px 260px at calc(50% 
   .profilo{background:radial-gradient(220px 220px at 85% 40px,rgb(13 122 132/.30),transparent 70%) no-repeat,radial-gradient(240px 240px at 15% 300px,rgb(6 86 153/.24),transparent 70%) no-repeat}
 }
 
+
+/* home: hero a slider. La prima slide è il benvenuto, le altre sono i banner promozionali (si aggiungono come <article class="slide">); foto a tutta larghezza con velo blu a sinistra */
+.hero{position:relative;overflow:hidden;margin:8px 8px 24px;border-radius:var(--r);background:#03203A;color:#fff}
+body.home .sospesa{background:rgb(255 255 255/.86)}
+.hero :is(h1,h2){color:#fff}
+.vetrina{display:grid;grid-auto-flow:column;grid-auto-columns:100%;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;overscroll-behavior-x:contain;scrollbar-width:none}
+.vetrina::-webkit-scrollbar{display:none}
+.slide{position:relative;display:flex;align-items:center;min-height:660px;padding:128px 0 120px;scroll-snap-align:start}
+.slide>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--px,70%) 50%}
+.slide::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgb(3 32 58/.92) 0,rgb(6 86 153/.82) 36%,rgb(6 86 153/.28) 62%,transparent 80%)}
+.slide .wrap{position:relative;z-index:2;width:100%}
+.messaggio{display:flex;flex-direction:column;align-items:flex-start;gap:16px;max-width:600px}
+.apertura{font-size:20px;line-height:1.4;font-weight:500}
+.slide h1,.slide h2{font-size:clamp(32px,3.2vw,46px);line-height:1.08;letter-spacing:-.025em}
+.messaggio .desc{font-size:19px;line-height:1.5;text-wrap:pretty}
+.messaggio .prezzo{margin:0;font-size:19px}
+.messaggio .nota{max-width:34em;font-size:16px;line-height:1.45}
+.messaggio .btn{margin-top:8px;gap:10px}
+.messaggio .btn.bianco{border-color:#fff;background:#fff;color:var(--blu)}
+.messaggio .btn.bianco:hover{border-color:var(--tinta);background:var(--tinta)}
+.messaggio .btn svg{width:18px;height:18px}
+/* comandi: barre di avanzamento (riempiono mentre la slide è ferma) a sinistra, frecce e pausa a destra */
+.controlli{position:absolute;left:0;right:0;bottom:32px;z-index:2}
+.controlli .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.segmenti{display:flex;flex:1;gap:8px;max-width:560px}
+.seg{position:relative;flex:1;height:28px;padding:0;border:0;background:none}
+.seg::before,.seg i{content:"";position:absolute;left:0;top:12px;height:4px;border-radius:4px}
+.seg::before{right:0;background:rgb(255 255 255/.4)}
+.seg i{width:0;background:#fff}
+.seg.fatto i{width:100%}
+.seg.on i{animation:riempi 7s linear forwards}
+@keyframes riempi{to{width:100%}}
+.hero.fermo .seg.on i{animation-play-state:paused}
+.frecce{display:flex;gap:8px}
+.frecce button{display:grid;place-items:center;width:44px;height:44px;padding:0;border:1px solid #C9DAEA;border-radius:50%;background:#fff;color:var(--blu)}
+.frecce button:hover{border-color:var(--accento)}
+.frecce svg{width:18px;height:18px}
+#pausa .i-play,#pausa[aria-pressed=true] .i-pausa{display:none}
+#pausa[aria-pressed=true] .i-play{display:block}
+@media (max-width:860px){
+  .slide{min-height:700px;align-items:flex-end;padding:320px 0 104px}
+  .slide>img{height:64%;bottom:auto}
+  .slide::before{background:linear-gradient(rgb(3 32 58/.25),rgb(3 32 58/.05) 20%,rgb(3 32 58/.7) 45%,#03203A 64%)}
+  .slide h1,.slide h2{font-size:32px}
+  .messaggio .nota{font-size:15px}
+  .controlli{bottom:24px}
+  .controlli .wrap{padding-inline:20px}
+}
+@media (prefers-reduced-motion:reduce){.vetrina{scroll-behavior:auto}}
+
+/* home: benvenuto sotto la hero. Fondo come l'hero senza foto, così il vetro dei quattro quadrati (il segno del logo) si vede; titolo leggero con sfumatura per riga */
+.benvenuto{position:relative;overflow-x:clip;padding:112px 0 72px;text-align:center}
+.cristalli{position:relative;isolation:isolate;width:240px;height:240px;margin:0 auto 28px}
+/* il colore sta solo dietro la croce: serve al vetro per vedersi */
+.cristalli::before{content:"";position:absolute;z-index:-1;inset:-70px -170px;background:radial-gradient(190px 150px at 62% 58%,#5FB4BE,transparent),radial-gradient(220px 150px at 40% 42%,#9CC6EF,transparent)}
+.cristalli i{position:absolute;width:108px;height:108px;border:2px solid #fff;border-radius:30px;background:linear-gradient(135deg,rgb(255 255 255/.6),rgb(255 255 255/.12));box-shadow:0 18px 38px rgb(6 86 153/.18),inset 0 0 22px rgb(255 255 255/.4);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);animation:fluttua 7s ease-in-out infinite}
+.cristalli i:nth-child(1){left:66px;top:6px}
+.cristalli i:nth-child(2){left:6px;top:66px;animation-delay:-1.7s}
+.cristalli i:nth-child(3){left:126px;top:66px;animation-delay:-3.4s}
+.cristalli i:nth-child(4){left:66px;top:126px;animation-delay:-5.1s}
+@keyframes fluttua{50%{translate:0 -7px}}
+.benvenuto h1{margin:0 auto;font-size:clamp(34px,4.4vw,62px);font-weight:300;line-height:1.14;letter-spacing:-.03em}
+.benvenuto h1 span{display:block;width:fit-content;margin-inline:auto;background:linear-gradient(90deg,var(--accento),var(--blu) 55%,#03203A);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.benvenuto>.wrap>p{margin:24px auto 0;font-size:20px;line-height:1.5}
+/* ricerca: vetro come il box Prenotazioni */
+.ricerca-hero{position:relative;z-index:3;margin-top:-68px}
+.trova{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 24px;align-items:center;padding:20px;border:1px solid #fff;border-radius:var(--r);background:rgb(255 255 255/.9);-webkit-backdrop-filter:blur(24px) saturate(160%);backdrop-filter:blur(24px) saturate(160%);box-shadow:0 0 0 1px rgb(6 86 153/.1),0 24px 56px rgb(6 86 153/.18)}
+.trova h2{padding-left:8px;font-size:22px}
+.trova .pannello{grid-column:1/-1}
+.schede{display:flex;gap:4px;padding:4px;border-radius:var(--r-ctrl);background:var(--card)}
+.schede button{height:40px;padding:0 16px;border:0;border-radius:9px;background:none;color:var(--blu);font-weight:600;font-size:16px;white-space:nowrap}
+.schede button[aria-selected=true]{background:var(--blu);color:#fff}
+.schede .corto{display:none}
+.campo{display:flex;gap:10px}
+.campo input{flex:1;min-width:0;height:56px;padding:0 16px 0 50px;border:1px solid #C9DAEA;border-radius:var(--r-ctrl);background:#fff url(icona-ricerca.svg) 16px 50%/20px no-repeat;font-size:17px}
+.campo input::placeholder{color:#5B6C80}
+.campo .btn{height:56px;min-width:150px}
+.evidenza{margin:18px 0 10px;font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips a{display:inline-flex;align-items:center;height:40px;padding:0 16px;border:1px solid #C9DAEA;border-radius:999px;background:#fff;color:var(--blu);font-size:16px;font-weight:600;text-decoration:none}
+.chips a:hover{border-color:var(--accento)}
+/* blocchi della home */
+.blocco{padding:72px 0}
+.blocco h2{margin-bottom:12px;font-size:clamp(28px,3vw,40px);line-height:1.15}
+.blocco .intro{max-width:46em;margin-bottom:8px}
+/* lo sfondo colorato della home sta qui, subito sotto le aree mediche */
+.blocco.tinta{margin:0 8px;border-radius:var(--r);background:radial-gradient(520px 460px at 84% 62%,#5FB4BE,transparent),radial-gradient(560px 440px at 62% 20%,#9CC6EF,transparent),linear-gradient(#CDE7EA,#E8F1FB)}
+.aree-home{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:0;padding:0;list-style:none}
+.carta{display:grid;grid-template-rows:auto 1fr auto;gap:22px;height:100%;padding:10px 10px 28px;border:1px solid #C9DAEA;border-radius:var(--r);background:var(--card);color:var(--testo);text-decoration:none}
+.carta:hover{border-color:var(--accento)}
+.carta>img{width:100%;height:var(--hi);border-radius:16px;object-fit:cover}
+.carta span{display:block;padding:0 18px}
+/* icona dell'area: cerchio bianco appoggiato sull'angolo in basso a sinistra della foto */
+.carta{position:relative;--hi:210px}
+.cerchio{position:absolute;left:26px;top:calc(10px + var(--hi) - 72px);display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:#fff;box-shadow:0 6px 18px rgb(3 32 58/.22)}
+.cerchio img{width:32px;height:32px;object-fit:contain}
+.carta b{display:block;margin-bottom:12px;color:var(--blu);font-size:1.25rem;font-weight:600;line-height:1.25}
+.carta small{display:block;font-size:17px;line-height:1.55}
+.vai{display:inline-flex;align-items:center;gap:8px;padding:0 18px;color:var(--accento);font-style:normal;font-weight:600}
+.vai svg{width:18px;height:18px}
+#aree{padding-top:8px}
+.piede-blocco{margin-top:32px;text-align:center}
+.blocco .nota-promo{margin-top:16px}
+.canali{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:32px 0 0;padding:0;list-style:none}
+.canali li{display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:28px;border:1px solid #C9DAEA;border-radius:var(--r);background:var(--card)}
+.canali .ic{display:grid;place-items:center;width:64px;height:64px;margin-bottom:6px;border-radius:20px;background:var(--accento)}
+.canali b{color:var(--blu);font-size:1.25rem;font-weight:600}
+.canali .btn{margin-top:auto}
+.canali .grande{color:var(--blu);font-size:1.5rem;font-weight:600;text-decoration:none}
+.canali .orari{margin:0;display:grid;gap:8px;width:100%}
+.canali .orari div{display:grid;gap:0}
+.canali .orari dt{font-weight:600}
+.canali .orari dd{margin:0}
+.centro .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.centro .lead{margin-bottom:16px;color:var(--blu);font-size:24px;font-weight:500;line-height:1.3}
+.centro .btn{margin-top:28px}
+.centro img{width:100%;height:440px;border-radius:var(--r);object-fit:cover;object-position:40% 50%}
+@media (max-width:1100px){.canali{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:900px){.aree-home{grid-template-columns:repeat(2,minmax(0,1fr))}.centro .wrap{grid-template-columns:minmax(0,1fr);gap:32px}.centro img{height:300px}}
+@media (max-width:640px){
+  .benvenuto{padding:64px 0 48px}
+  .cristalli{transform:scale(.8);margin-bottom:8px}
+  .benvenuto>.wrap>p{font-size:18px}
+  .campo{flex-direction:column}
+  .campo input{flex:none}
+  .blocco{padding:48px 0}
+  .aree-home,.canali{grid-template-columns:minmax(0,1fr)}
+  .carta{--hi:190px}
+  .blocco.tinta{margin-inline:0;border-radius:0}
+}
+@media (prefers-reduced-motion:reduce){.cristalli i{animation:none}}
+
+/* la ricerca copre il bordo della hero: comandi e testi delle slide salgono */
+.hero .controlli{bottom:68px}
+.slide{min-height:690px;padding-bottom:150px}
+@media (max-width:860px){.slide{min-height:720px;padding-bottom:128px}.hero .controlli{bottom:52px}.ricerca-hero{margin-top:-52px}
+  .trova{grid-template-columns:minmax(0,1fr);gap:12px;padding:16px;background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none}
+  .trova h2{padding-left:0;font-size:20px}
+  .schede button{flex:1;padding:0 8px}
+  .schede .lungo{display:none}
+  .schede .corto{display:inline}
+}

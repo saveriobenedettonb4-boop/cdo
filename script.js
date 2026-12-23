@@ -13,7 +13,7 @@ const SPECIALITA = {
 const piatto = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/’/g, "'").toLowerCase();
 const medici = MEDICI.map(m => ({ ...m, lettera: m.cognome[0].toUpperCase(), testo: piatto(`${m.nome} ${m.cognome} ${m.nome}`) }))
   .sort((a, b) => a.cognome.localeCompare(b.cognome, 'it') || a.nome.localeCompare(b.nome, 'it'));
-let q = '', spec = '', sesso = '', lettera = '';
+let q = new URLSearchParams(location.search).get('q') || '', spec = '', sesso = '', lettera = '';
 
 const nomi = Object.keys(SPECIALITA).filter(s => medici.some(m => SPECIALITA[s].test(m.spec)));
 $('#indice').innerHTML = '<button type="button" class="tutti" data-l="">Tutti</button>' + [...new Set(medici.map(m => m.lettera))].map(l => `<button type="button" data-l="${l}" aria-label="Cognomi con la lettera ${l}">${l}</button>`).join('');

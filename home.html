@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Centro Diagnostico Ostiense</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="stile.css">
+</head>
+<body class="home">
+
+<div class="azioni">
+  <div class="wrap">
+    <a href="#" data-stub>Referti online</a>
+    <a href="#" data-stub>Ti richiamiamo noi</a>
+    <a href="tel:+3906571071">CUP 06 571 071</a>
+  </div>
+</div>
+
+<header class="testata sospesa">
+  <div class="wrap">
+    <a class="logo" href="home.html"><img src="logo.svg" alt="Centro Diagnostico Ostiense, vai alla home" width="249" height="46"></a>
+    <button class="btn burger" id="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" aria-label="Principale"><ul id="voci"></ul></nav>
+    <a class="lente" href="#" data-stub aria-label="Cerca nel sito"><img src="icona-ricerca.svg" alt="" width="22" height="22"></a>
+    <a class="btn pieno prenota" href="#" data-stub><img src="icona-prenota.svg" alt="" width="20" height="20">Prenota una visita</a>
+  </div>
+</header>
+
+<!-- Testi e foto dei banner presi da https://cdostiense.it/ il 23/12/2026; la prima slide è il benvenuto, le altre sono i banner promozionali: se ne aggiungono o tolgono senza toccare il resto -->
+<main>
+  <section class="hero" aria-roledescription="carousel" aria-label="In evidenza">
+    <div class="vetrina" id="vetrina">
+      <article class="slide" role="group" aria-roledescription="slide" aria-label="1 di 4: Ecografia prostatica" style="--px:82%">
+        <img src="https://cdostiense.it/wp-content/uploads/2026/11/Centro-Diagnostico-Ostiense-promo-ecografia-prostatica-home.webp" alt="" fetchpriority="high">
+        <div class="wrap"><div class="messaggio">
+          <p class="apertura">Quei piccoli fastidi urinari meritano attenzione. Comincia a prenderti cura di te con un esame semplice.</p>
+          <h2>Ecografia prostatica</h2>
+          <p class="prezzo"><strong>60€*</strong> fino al 31 gennaio in regime privato</p><p class="nota">*Prezzo valido in regime privato. Se hai un’assicurazione contattaci per conoscere la tariffa a te dedicata.</p>
+          <a class="btn bianco" href="https://radiologia.cdostiense.it/promo-ecografia-prostatica-per-prevenzione-maschile/" target="_blank" rel="noopener">Scopri la promozione <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div></div>
+      </article>
+      <article class="slide" role="group" aria-roledescription="slide" aria-label="2 di 4: TAC al torace" style="--px:85%">
+        <img src="https://cdostiense.it/wp-content/uploads/2026/11/Centro-Diagnostico-Ostiense-promo-tac-al-torace-pacchetti.webp" alt="" loading="lazy">
+        <div class="wrap"><div class="messaggio">
+          <p class="apertura">Respiri smog o fumo ogni giorno?</p>
+          <h2>TAC al torace ad alta risoluzione</h2>
+          <p class="prezzo"><strong>150€*</strong> fino al 31 gennaio</p><p class="nota">*Prezzo valido in regime privato. Se hai un’assicurazione contattaci per conoscere la tariffa a te dedicata.</p>
+          <a class="btn bianco" href="https://radiologia.cdostiense.it/promo-tac-al-torace-ad-alta-risoluzione-hrct/" target="_blank" rel="noopener">Scopri la promozione <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div></div>
+      </article>
+      <article class="slide" role="group" aria-roledescription="slide" aria-label="3 di 4: Prevenzione Rosa" style="--px:62%">
+        <img src="https://cdostiense.it/wp-content/uploads/2026/09/Centro-Diagnostico-Ostiense-prevenzione-rosa-2026-pacchetti.webp" alt="" loading="lazy">
+        <div class="wrap"><div class="messaggio">
+          <p class="apertura">Prevenzione Rosa</p>
+          <h2>Il percorso di prevenzione senologica del Centro Diagnostico Ostiense</h2>
+          <p class="desc">Prenota il pacchetto di visite ed esami senologici adatto a te a tariffa agevolata.</p>
+          <a class="btn bianco" href="https://senologia.cdostiense.it/prevenzione-rosa-2026/" target="_blank" rel="noopener">Scopri la promozione <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div></div>
+      </article>
+      <article class="slide" role="group" aria-roledescription="slide" aria-label="4 di 4: Over 60 il mercoledì" style="--px:62%">
+        <img src="https://cdostiense.it/wp-content/uploads/2026/11/Centro-Diagnostico-Ostiense-promo-mercoledi-over-60-pacchetti.webp" alt="" loading="lazy">
+        <div class="wrap"><div class="messaggio">
+          <p class="apertura">Hai più di 60 anni?</p>
+          <h2>Il mercoledì pomeriggio ci prendiamo cura di te!</h2>
+          <p class="desc">Condizioni esclusive il mercoledì dalle 17 alle 20 su tutte le prestazioni di Diagnostica per immagini. Tariffa sociale agevolata per i privati o con franchigia azzerata per gli assicurati.</p>
+          <a class="btn bianco" href="https://promo.cdostiense.it/diagnostica-per-immagini-per-over-60/" target="_blank" rel="noopener">Scopri la promozione <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div></div>
+      </article>
+    </div>
+    <div class="controlli"><div class="wrap">
+      <div class="segmenti"><button class="seg" type="button" aria-label="Vai alla slide 1: Ecografia prostatica"><i></i></button><button class="seg" type="button" aria-label="Vai alla slide 2: TAC al torace"><i></i></button><button class="seg" type="button" aria-label="Vai alla slide 3: Prevenzione Rosa"><i></i></button><button class="seg" type="button" aria-label="Vai alla slide 4: Over 60 il mercoledì"><i></i></button></div>
+      <div class="frecce">
+        <button type="button" data-verso="-1" aria-label="Slide precedente"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M15 9H3M8 4 3 9l5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button type="button" data-verso="1" aria-label="Slide successiva"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button type="button" id="pausa" aria-pressed="false" aria-label="Metti in pausa lo scorrimento"><svg class="i-pausa" viewBox="0 0 18 18" aria-hidden="true"><path d="M6 4v10M12 4v10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><svg class="i-play" viewBox="0 0 18 18" aria-hidden="true"><path d="M6 4l8 5-8 5z" fill="currentColor"/></svg></button>
+      </div>
+    </div></div>
+  </section>
+
+  <!-- ricerca subito sotto la hero, appoggiata sul suo bordo -->
+  <div class="wrap ricerca-hero">
+      <form class="trova" id="trova" role="search" aria-labelledby="trova-t">
+        <h2 id="trova-t">Cerca una prestazione o un medico</h2>
+        <div class="schede" role="tablist"><button type="button" role="tab" id="s1" aria-controls="p1" aria-selected="true" tabindex="0" aria-label="Scegli gli esami specialistici"><span class="lungo">Scegli gli esami specialistici</span><span class="corto">Esami</span></button><button type="button" role="tab" id="s2" aria-controls="p2" aria-selected="false" tabindex="-1" aria-label="Seleziona le aree mediche"><span class="lungo">Seleziona le aree mediche</span><span class="corto">Aree</span></button><button type="button" role="tab" id="s3" aria-controls="p3" aria-selected="false" tabindex="-1" aria-label="Cerca un medico"><span class="lungo">Cerca un medico</span><span class="corto">Medico</span></button></div>
+        <div class="pannello" role="tabpanel" id="p1" aria-labelledby="s1">
+          <div class="campo"><input id="c1" type="search" aria-label="Cerca la visita specialistica o l’esame diagnostico" placeholder="Digita la prestazione medica da prenotare" autocomplete="off"><button class="btn pieno" type="submit">Cerca</button></div>
+        </div>
+        <div class="pannello" role="tabpanel" id="p2" aria-labelledby="s2" hidden>
+          <div class="campo"><input id="c2" type="search" list="elenco-aree" aria-label="Cerca un’area medica" placeholder="Inserisci il nome di un’area medica" autocomplete="off"><button class="btn pieno" type="submit">Cerca</button></div>
+          <datalist id="elenco-aree"><option value="Diagnostica per immagini"><option value="Odontoiatria"><option value="Fisioterapia"><option value="Angiologia e Chirurgia vascolare"><option value="Dermatologia"><option value="Chirurgia generale"><option value="Ginecologia"><option value="Andrologia"><option value="Cardiologia"></datalist>
+          <p class="evidenza">Oppure seleziona le aree mediche in evidenza.</p>
+          <div class="chips"><a href="diagnostica-per-immagini.html">Diagnostica per immagini</a><a href="https://cdostiense.it/aree-mediche/odontoiatria-a-roma/" target="_blank" rel="noopener">Odontoiatria</a><a href="https://cdostiense.it/aree-mediche/fisioterapia-a-roma/" target="_blank" rel="noopener">Fisioterapia</a><a href="https://cdostiense.it/aree-mediche/angiologia-e-chirurgia-vascolare-a-roma/" target="_blank" rel="noopener">Angiologia e Chirurgia vascolare</a><a href="https://cdostiense.it/aree-mediche/dermatologia-a-roma/" target="_blank" rel="noopener">Dermatologia</a><a href="https://cdostiense.it/aree-mediche/chirurgia-generale-a-roma/" target="_blank" rel="noopener">Chirurgia generale</a><a href="https://cdostiense.it/aree-mediche/ginecologia-a-roma/" target="_blank" rel="noopener">Ginecologia</a><a href="https://cdostiense.it/aree-mediche/andrologia-a-roma/" target="_blank" rel="noopener">Andrologia</a><a href="https://cdostiense.it/aree-mediche/cardiologia-a-roma/" target="_blank" rel="noopener">Cardiologia</a></div>
+        </div>
+        <div class="pannello" role="tabpanel" id="p3" aria-labelledby="s3" hidden>
+          <div class="campo"><input id="c3" type="search" aria-label="Cerca il medico per cognome" placeholder="Digita il nome del medico" autocomplete="off"><button class="btn pieno" type="submit">Cerca</button></div>
+        </div>
+      </form>
+  </div>
+
+  <!-- Testi presi da https://cdostiense.it/ il 23/12/2026 -->
+  <section class="benvenuto" aria-labelledby="ben-t">
+    <div class="cristalli" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <div class="wrap">
+      <h1 id="ben-t"><span>Ti diamo il benvenuto al</span> <span>Centro Diagnostico Ostiense</span></h1>
+      <p>Al servizio di tutta la famiglia da oltre 30 anni.<br>Scopri le nostre aree mediche di eccellenza.</p>
+    </div>
+  </section>
+
+  <section class="blocco" aria-label="Aree mediche" id="aree">
+    <div class="wrap">
+      <ul class="aree-home">
+        <li><a class="carta" href="diagnostica-per-immagini.html"><img src="https://cdostiense.it/wp-content/uploads/2024/02/Diagnostica-per-immagini-per-sito.png" alt="" loading="lazy"><i class="cerchio"><img src="icone-aree/icona-cdo-radiologia-ed-ecografia.svg" alt="" width="32" height="32"></i><span><b>Diagnostica per immagini</b><small>Tecnologie avanzate per una meticolosa diagnostica per immagini.</small></span><em class="vai">Approfondisci <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></em></a></li>
+        <li><a class="carta" href="https://cdostiense.it/aree-mediche/odontoiatria-a-roma/" target="_blank" rel="noopener"><img src="https://cdostiense.it/wp-content/uploads/2023/11/donna-felice-studio-dentistico-1024x683.jpg" alt="" loading="lazy"><i class="cerchio"><img src="icone-aree/icona-cdo-odontoiatria.svg" alt="" width="32" height="32"></i><span><b>Odontoiatria</b><small>Prestazioni specialistiche per la salute dentale di adulti e bambini.</small></span><em class="vai">Approfondisci <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></em></a></li>
+        <li><a class="carta" href="https://cdostiense.it/aree-mediche/fisioterapia-a-roma/" target="_blank" rel="noopener"><img src="https://cdostiense.it/wp-content/uploads/2024/01/fisioterapia-anziano-over-65anni-1024x683.jpg" alt="" loading="lazy"><i class="cerchio"><img src="icone-aree/icona-fisioterapia-area-medica.svg" alt="" width="32" height="32"></i><span><b>Fisioterapia</b><small>Terapie manuali e strumentali per recuperare la funzionalità articolare.</small></span><em class="vai">Approfondisci <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></em></a></li>
+        <li><a class="carta" href="https://cdostiense.it/aree-mediche/angiologia-e-chirurgia-vascolare-a-roma/" target="_blank" rel="noopener"><img src="https://cdostiense.it/wp-content/uploads/2024/01/Medico-mostra-la-dilatazione-dei-piccoli-vasi-sanguigni-della-pelle-sulla-gamba-1024x683.jpg" alt="" loading="lazy"><i class="cerchio"><img src="icone-aree/icona-angiologia-area-medica.svg" alt="" width="32" height="32"></i><span><b>Angiologia e Chirurgia vascolare</b><small>Protezione del sistema venoso per la prevenzione cardiovascolare.</small></span><em class="vai">Approfondisci <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></em></a></li>
+        <li><a class="carta" href="https://cdostiense.it/aree-mediche/dermatologia-a-roma/" target="_blank" rel="noopener"><img src="https://cdostiense.it/wp-content/uploads/2024/01/donna-che-controlla-il-neo-1024x683.jpg" alt="" loading="lazy"><i class="cerchio"><img src="icone-aree/icona-dermatologia-area-medica.svg" alt="" width="32" height="32"></i><span><b>Dermatologia</b><small>Diagnosi, prevenzione e cura delle malattie cutanee.</small></span><em class="vai">Approfondisci <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></em></a></li>
+        <li><a class="carta" href="https://cdostiense.it/aree-mediche/chirurgia-generale-a-roma/" target="_blank" rel="noopener"><img src="https://cdostiense.it/wp-content/uploads/2024/01/chirurgia-generale-1024x683.jpg" alt="" loading="lazy"><i class="cerchio"><img src="icone-aree/icona-chirurgia-generale-area-medica.svg" alt="" width="32" height="32"></i><span><b>Chirurgia generale</b><small>Esami diagnostici e trattamenti mini-invasivi di numerose patologie chirurgiche.</small></span><em class="vai">Approfondisci <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></em></a></li>
+        <li><a class="carta" href="https://cdostiense.it/aree-mediche/ginecologia-a-roma/" target="_blank" rel="noopener"><img src="https://cdostiense.it/wp-content/uploads/2024/01/esame-ultrasuono-per-donna-1024x683.jpg" alt="" loading="lazy"><i class="cerchio"><img src="icone-aree/icona-ginecologia-area-cdo.svg" alt="" width="32" height="32"></i><span><b>Ginecologia</b><small>Prevenzione e cura femminile in età fertile e in menopausa.</small></span><em class="vai">Approfondisci <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></em></a></li>
+        <li><a class="carta" href="https://cdostiense.it/aree-mediche/andrologia-a-roma/" target="_blank" rel="noopener"><img src="https://cdostiense.it/wp-content/uploads/2024/01/consultazione-urologica-apparato-maschile-1024x683.jpg" alt="" loading="lazy"><i class="cerchio"><img src="icone-aree/icona-andrologia-area-medica.svg" alt="" width="32" height="32"></i><span><b>Andrologia</b><small>Diagnosi, cura e prevenzione delle patologie maschili.</small></span><em class="vai">Approfondisci <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></em></a></li>
+        <li><a class="carta" href="https://cdostiense.it/aree-mediche/cardiologia-a-roma/" target="_blank" rel="noopener"><img src="https://cdostiense.it/wp-content/uploads/2024/01/dottore-visita-cardiologica-al-paziente-1024x683.jpg" alt="" loading="lazy"><i class="cerchio"><img src="icone-aree/icona-cardiologia-area-medica.svg" alt="" width="32" height="32"></i><span><b>Cardiologia</b><small>Prevenzione e cura delle patologie cardiache.</small></span><em class="vai">Approfondisci <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></em></a></li>
+      </ul>
+      <p class="piede-blocco"><a class="btn pieno" href="aree-mediche.html">Tutte le aree mediche</a></p>
+    </div>
+  </section>
+
+  <section class="blocco tinta" aria-labelledby="pacc-t">
+    <div class="wrap">
+      <h2 id="pacc-t">Pacchetti prevenzione attivi questo mese</h2>
+      <p class="intro">Le nostre promozioni per la tua prevenzione. Scopri le visite e gli esami specialistici in promozione. Previeni le patologie più frequenti.</p>
+    <div class="promo carosello" aria-label="Pacchetti prevenzione attivi">
+      <a href="https://radiologia.cdostiense.it/promo-tac-al-torace-ad-alta-risoluzione-hrct/" target="_blank" rel="noopener">
+        <img src="https://cdostiense.it/wp-content/uploads/2026/11/Centro-Diagnostico-Ostiense-promo-tac-al-torace-pacchetti.webp" alt="" loading="lazy" style="object-position:68% 40%">
+        <div><small>Respiri smog o fumo ogni giorno?</small><b>TAC al torace ad alta risoluzione</b><p class="prezzo"><strong>150€*</strong> fino al 31 gennaio</p><span class="btn">Scopri la promozione <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+      </a>
+      <a href="https://radiologia.cdostiense.it/promo-ecografia-prostatica-per-prevenzione-maschile/" target="_blank" rel="noopener">
+        <img src="https://cdostiense.it/wp-content/uploads/2026/11/Centro-Diagnostico-Ostiense-promo-ecografia-prostatica-pacchetti.webp" alt="" loading="lazy" style="object-position:78% 40%">
+        <div><small>Quei piccoli fastidi urinari meritano attenzione.</small><b>Ecografia prostatica</b><p class="prezzo"><strong>60€*</strong> fino al 31 gennaio</p><span class="btn">Scopri la promozione <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+      </a>
+      <a href="https://senologia.cdostiense.it/prevenzione-rosa-2026/" target="_blank" rel="noopener">
+        <img src="https://cdostiense.it/wp-content/uploads/2026/09/Centro-Diagnostico-Ostiense-prevenzione-rosa-2026-pacchetti.webp" alt="" loading="lazy" style="object-position:70% 40%">
+        <div><small>Prevenzione Rosa</small><b>Il percorso di prevenzione senologica del Centro Diagnostico Ostiense</b><p class="desc">Prenota il pacchetto di visite ed esami senologici adatto a te a tariffa agevolata.</p><span class="btn">Scopri la promozione <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+      </a>
+      <a href="https://promo.cdostiense.it/diagnostica-per-immagini-per-over-60/" target="_blank" rel="noopener">
+        <img src="https://cdostiense.it/wp-content/uploads/2026/11/Centro-Diagnostico-Ostiense-promo-mercoledi-over-60-pacchetti.webp" alt="" loading="lazy" style="object-position:70% 40%">
+        <div><small>Hai più di 60 anni?</small><b>Il mercoledì pomeriggio ci prendiamo cura di te!</b><p class="desc">Condizioni esclusive il mercoledì dalle 17 alle 20 su tutte le prestazioni di Diagnostica per immagini.</p><span class="btn">Scopri la promozione <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+      </a>
+    </div>
+    <div class="comandi">
+      <div class="avanzamento" aria-hidden="true"><i></i></div>
+      <button type="button" data-verso="-1" aria-label="Pacchetti precedenti"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M15 9H3M8 4 3 9l5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button type="button" data-verso="1" aria-label="Pacchetti successivi"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+
+      <p class="nota-promo">*Prezzo valido in regime privato. Se hai un’assicurazione contattaci per conoscere la tariffa a te dedicata.</p>
+    </div>
+  </section>
+
+  <section class="blocco" aria-labelledby="pren-t">
+    <div class="wrap">
+      <h2 id="pren-t">Come prenotare</h2>
+      <ul class="canali">
+        <li><span class="ic"><img src="icona-tel-bianca.svg" alt="" width="36" height="36"></span><p>Per prenotare contatta il</p><a class="grande" href="tel:+3906571071">CUP <span class="nowrap">06 571 071</span></a></li>
+        <li><span class="ic"><img src="icona-orario.svg" alt="" width="36" height="36"></span><dl class="orari"><div><dt>Dal lunedì al venerdì</dt><dd>ore 7:00 - 20:00</dd></div><div><dt>Sabato</dt><dd>ore 7:00 - 13:00</dd></div><div><dt>Domenica</dt><dd>chiuso</dd></div></dl></li>
+        <li><span class="ic"><img src="icona-persona.svg" alt="" width="36" height="36"></span><b>Prenota di persona</b><a class="btn" href="https://maps.app.goo.gl/JjGPbY84HMyvsWHy6" target="_blank" rel="noopener">Come arrivare</a></li>
+        <li><span class="ic"><img src="icona-online.svg" alt="" width="36" height="36"></span><b>Prenota online</b><a class="btn pieno" href="https://cdostiense.it/prenotazione-visita-online/" target="_blank" rel="noopener">Prenota una visita</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="blocco centro" aria-labelledby="centro-t">
+    <div class="wrap">
+      <div>
+        <h2 id="centro-t">Centro Diagnostico Ostiense</h2>
+        <p class="lead">La precisione che conta, la cura che meriti.</p>
+        <p>Il Centro Diagnostico Ostiense è una struttura sanitaria poliambulatoriale che offre servizi diagnostici e terapeutici altamente specializzati e costituisce il centro operativo di un vero e proprio network sanitario.</p>
+        <a class="btn pieno" href="https://cdostiense.it/il-centro/" target="_blank" rel="noopener">Visita il centro</a>
+      </div>
+      <img src="https://cdostiense.it/wp-content/uploads/2026/12/cdo-reception-interno.webp" alt="La reception del Centro Diagnostico Ostiense" loading="lazy">
+    </div>
+  </section>
+</main>
+
+
+<footer>
+  <div class="wrap">
+    <nav aria-label="Piè di pagina"><a href="#" data-stub>Chi siamo</a><a href="#" data-stub>Contatti</a><a href="#" data-stub>Privacy policy</a><a href="#" data-stub>Cookie policy</a></nav>
+    <span>Prototipo di lavoro, non è il sito pubblicato.</span>
+  </div>
+</footer>
+
+<div class="avviso" id="avviso" role="status"></div>
+<script src="menu.js"></script>
+<script src="home.js"></script>
+</body>
+</html>
